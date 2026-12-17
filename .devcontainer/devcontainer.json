@@ -1,0 +1,5 @@
+{
+  "name": "BIF Big Data - Projekt",
+  "image": "ghcr.io/linkhack/bif-big-data-devcontainer:2026.1",
+  "updateContentCommand": "python3 -m pip install -r projekt/requirements.txt"
+}
