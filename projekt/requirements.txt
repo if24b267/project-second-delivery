@@ -1,0 +1,9 @@
+requests
+pandas
+numpy
+matplotlib
+pymongo[srv]
+sqlalchemy
+psycopg[binary]
+pyarrow
+pyspark==3.4.4
